@@ -333,10 +333,10 @@ hl.bind("XF86AudioPrev",  hl.dsp.exec_cmd("playerctl previous"),   { locked = tr
 hl.bind("SHIFT + XF86AudioRaiseVolume", hl.dsp.exec_cmd("wpctl set-volume -l 1 @DEFAULT_AUDIO_SOURCE@ 5%+"), { locked = true, repeating = true })
 hl.bind("SHIFT + XF86AudioLowerVolume", hl.dsp.exec_cmd("wpctl set-volume @DEFAULT_AUDIO_SOURCE@ 5%-"), { locked = true, repeating = true })
 hl.bind("Print", hl.dsp.exec_cmd(
-    [[FILE=~/Pictures/Screenshot_$(date +%Y%m%d_%H%M%S).png && grim -g "$(slurp)" "$FILE" && wl-copy < "$FILE" && notify-send "Screenshot" "Region saved & copied"]]
+    [[FILE="$HOME/Pictures/Screenshot from $(date '+%Y-%m-%d %H-%M-%S').png" && grim -g "$(slurp)" "$FILE" && wl-copy < "$FILE" && notify-send "Screenshot" "Region saved & copied"]]
 ))
 hl.bind("SHIFT + Print", hl.dsp.exec_cmd(
-    [[FILE=~/Pictures/Screenshot_$(date +%Y%m%d_%H%M%S).png && grim "$FILE" && wl-copy < "$FILE" && notify-send "Screenshot" "Saved & copied"]]
+    [[FILE="$HOME/Pictures/Screenshot from $(date '+%Y-%m-%d %H-%M-%S').png" && grim "$FILE" && wl-copy < "$FILE" && notify-send "Screenshot" "Saved & copied"]]
 ))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd("hyprlock"))
 hl.bind(mainMod .. " + Escape", hl.dsp.exec_cmd([[sh -c '
